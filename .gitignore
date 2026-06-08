@@ -1,0 +1,25 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.mlx
+*.mlapp
+*.slx
+*.slxc
+*.p
+octave-workspace
+
+# Data files (large, not tracked)
+*.nii
+*.nii.gz
+data/
+
+# Results (generated, not tracked)
+results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
